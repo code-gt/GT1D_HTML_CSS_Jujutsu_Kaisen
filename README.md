@@ -121,6 +121,5 @@ Vous devez mettre en pratique les propriétés fondamentales du CSS :
 
 # 5. Maquette à reproduire
 
-> Ajoutez ici la capture d'écran du rendu final attendu :
-> `![Maquette Jujutsu Kaisen](resultat.png)`
+<img src="resultat.png" alt="Gojo" width="100%"/>
 
