@@ -117,7 +117,7 @@ Vous devez mettre en pratique les propriétés fondamentales du CSS :
    - être **centrée**
    - avoir une **bordure violette uniquement en bas** 
 
-5. Le fond de la page web doit utiliser l'image `fond-jjk.jpg` en plein écran.
+5. Le fond de la page web doit utiliser l'image `satoru-gojo-wallpaper.jpg` en plein écran.
 
 ---
 
