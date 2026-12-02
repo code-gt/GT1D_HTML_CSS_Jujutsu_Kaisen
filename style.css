@@ -1,0 +1,20 @@
+/* FOND DU SITE AVEC IMAGE D'ARRIÈRE-PLAN */
+
+body {
+    background-image: url('satoru-gojo-wallpaper.jpg');
+    background-size: cover;         /* L'image couvre tout l'écran */
+    background-position: center;    /* Centrée horizontalement et verticalement */
+    background-repeat: no-repeat;   /* Pas de répétition */
+    background-attachment: fixed;   /* Reste fixe au scroll */
+    background-color: #080b12;      /* Couleur de secours si l'image ne charge pas */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 0;
+    min-height: 100vh;
+}
+
+/* BLOC PRINCIPAL DE LA CARTE */
+
+.carte {
+  
+}
