@@ -5,6 +5,8 @@ Réaliser sur VS Code une **carte de personnage inspirée de l’univers de Juju
 
 Ce TP est à réaliser en **autonomie** pour valider les acquis vus ensemble lors des ateliers précédents. Vous devez reproduire au plus proche la maquette fournie.
 
+<img src="resultat.png" alt="Gojo" width="100%"/>
+
 ---
 
 # 1. Contenu à utiliser (textes + images + couleurs)
